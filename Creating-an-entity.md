@@ -15,3 +15,17 @@ There are multiple ways of using the `jhipster entity' as follows.
 * `jhipster entity <entity name> --skip-server` - This will skip the server-side code and will generate only the client-side code.
 * `jhipster entity <entity name> --skip-client` - This will skip the client-side code and will generate only the server-side code.
 * `jhipster entity <entity name> --db` - Specify the database when skipping server side generation, has no effect otherwise.
+
+EX:- Lets say we are creating two entities **customer** and **address** entities.
+customer entity has 
+1. name
+2. age
+3. email_id
+4. Address(Many to one mapped.)
+
+address entity has 
+1. address
+2. pincode
+
+
+  
